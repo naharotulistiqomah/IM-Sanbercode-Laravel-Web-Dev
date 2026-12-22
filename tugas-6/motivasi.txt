@@ -1,0 +1,7 @@
+Saya mengikuti bootcamp Laravel Web Dev karena ingin mengenal Laravel lebih jauh,
+terutama bagaimana alur sistemnya bekerja, mulai dari request yang masuk lewat
+route, diproses oleh controller dan model, sampai ditampilkan kembali ke pengguna
+melalui view. Saya ingin memahami cara tiap bagian saling terhubung, bukan hanya
+menghafal kodenya. Setelah mengikuti bootcamp ini, harapan saya adalah bisa
+membangun aplikasi web sendiri dengan Laravel dan memahami alur kerjanya dengan
+baik, sehingga lebih percaya diri saat mengembangkan proyek di masa depan.
